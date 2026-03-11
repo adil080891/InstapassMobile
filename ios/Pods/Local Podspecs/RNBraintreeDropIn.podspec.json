@@ -1,0 +1,38 @@
+{
+  "name": "RNBraintreeDropIn",
+  "version": "2.9.0",
+  "summary": "RNBraintreeDropIn",
+  "description": "RNBraintreeDropIn",
+  "homepage": "https://github.com/xbenjii/react-native-braintree-dropin-ui",
+  "license": "MIT",
+  "authors": {
+    "author": "github@xbenjii.co.uk"
+  },
+  "platforms": {
+    "ios": "15.6"
+  },
+  "source": {
+    "git": "git@github.com:xbenjii/react-native-braintree-dropin-ui.git",
+    "tag": "master"
+  },
+  "source_files": "ios/**/*.{h,m}",
+  "requires_arc": true,
+  "dependencies": {
+    "React": [],
+    "Braintree": [
+      "5.27.0"
+    ],
+    "BraintreeDropIn": [
+      "9.14.0"
+    ],
+    "Braintree/DataCollector": [
+      "5.27.0"
+    ],
+    "Braintree/ApplePay": [
+      "5.27.0"
+    ],
+    "Braintree/Venmo": [
+      "5.27.0"
+    ]
+  }
+}
